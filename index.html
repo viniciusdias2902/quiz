@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz - Programação</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="script" href="script.js" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="screen " id="start-screen">
+        <h1 class="main-title">Quiz</h1>
+        <p>Teste seu conhecimento de programação com essas questões</p>
+        <button class="start-btn">Começar o quiz</button>
+      </div>
+      <div class="screen  " id="quiz-screen">
+        <div class="quiz-header">
+          <h2 id="question-text">Questão</h2>
+          <div class="quiz-info">
+            <p>
+              Questão <span id="current-question">1</span> de
+              <span id="number-questions">5</span>
+            </p>
+            <p>Score: <span id="score">0</span></p>
+          </div>
+        </div>
+        <div class="answers-container">
+            <button class="answer-btn">Questão 1</button>
+            <button class="answer-btn">Questão 2</button>
+            <button class="answer-btn">Questão 3</button>
+            <button class="answer-btn">Questão 4</button>
+        </div>
+        <div class="progress-bar">
+          <div class="progress"></div>
+        </div>
+      </div>
+      <div class="screen active" id="results-screen">
+        <h2 class="main-title">Resultados do quiz</h1>
+            <div class="result-info">
+                <p> 
+                    Você pontuou <span id="final-score">1</span> de<span id="max-score"> 5</span>
+                </p>
+        <div id="result-message">Bom trabalho</div></div>
+        <button class="start-btn">Reiniciar o quiz</button>
+      </div>
+    </main>
+  </body>
+</html>
